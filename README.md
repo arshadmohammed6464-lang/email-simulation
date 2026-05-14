@@ -26,3 +26,17 @@ Follow these steps to run the project locally:
    *Start the Server:*
    ```bash
    node index.js
+
+### Example API Response (GET /api/analytics)
+Jab aap is endpoint ko hit karte hain, toh aapko aisa data milta hai:
+
+[
+  {
+    "id": "abc-123-uuid",
+    "email": "user@example.com",
+    "status": "enabled",
+    "dailyLimit": 5,
+    "sentToday": 1,
+    "reputation": 0.1
+  }
+]
